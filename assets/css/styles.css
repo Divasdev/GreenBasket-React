@@ -1903,7 +1903,7 @@ header {
 
 
 .discount-card {
-  background-image: url(Images/hero_background_pattern.png);
+  background-image: url('../images/hero_background_pattern.png');
   /* width: 90%; Removed to allow flex sizing on desktop */
   flex: 1;
   /* Take available space */
@@ -2515,7 +2515,7 @@ header {
 
 
 .newsletter {
-  background-image: url(Images/hero_background_pattern.png);
+  background-image: url('../images/hero_background_pattern.png');
   text-align: center;
   padding: 100px 20px;
   /* Reduce side padding */
